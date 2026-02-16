@@ -15,8 +15,9 @@ A collection of cool, modern animated UI components recreated from designs I fin
 - Animation: Motion for React
 
 ## Components
-
-- [Hover-card](https://funcodeui.vercel.app/components/hover-card)
-- [Invite-card](https://funcodeui.vercel.app/components/invite-card)
-- [navBar](https://funcodeui.vercel.app/components/navbar)
-- [sideBar](https://funcodeui.vercel.app/components/sidebar)
+- [Cursor-mask](https://uilabs-kohl.vercel.app/components/cursormask)
+- [Cursor-spotlight](https://uilabs-kohl.vercel.app/components/cursorspotlight)
+- [Hover-card](https://uilabs-kohl.vercel.app/components/hovercard)
+- [Invite-card](https://uilabs-kohl.vercel.app/components/invitecard)
+- [navBar](https://uilabs-kohl.vercel.app/components/navbar)
+- [sideBar](https://uilabs-kohl.vercel.app/components/sidebar)
